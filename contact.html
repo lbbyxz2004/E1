@@ -1,53 +1,55 @@
-/* Basic styling using the client's requested colors */
-body {
-  background-color: #1e2b42; /* Night blue background */
-  color: #f5efe0; /* Light sand text */
-  font-family: Arial, sans-serif;
-  margin: 0;
-  padding: 20px;
-}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Booking Request - Kuivasjärven Rantasaunat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-/* Style the navigation menu */
-nav {
-  margin-bottom: 30px;
-}
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">Our Saunas</a>
+      <a href="projects.html">Availability</a>
+      <a href="contact.html">Booking Request</a>
+    </nav>
+  </header>
 
-nav a {
-  color: #f2b544; /* Amber links */
-  text-decoration: none;
-  font-weight: bold;
-  margin-right: 15px;
-}
+  <main>
+    <h1>Send a Booking Request</h1>
+    <p>Fill out this form to request a sauna. The form will catch mistakes. We will confirm your booking by phone.</p>
+    
+    <form action="#" method="POST">
+      
+      <label for="name">Your Name:</label><br>
+      <input type="text" id="name" name="name" required><br>
 
-nav a:hover {
-  text-decoration: underline;
-}
+      <label for="phone">Phone Number:</label><br>
+      <input type="tel" id="phone" name="phone" required><br>
 
-/* Style the headings */
-h1, h2 {
-  color: #f2b544; /* Amber headings */
-}
+      <label for="sauna">Which sauna do you want?</label><br>
+      <select id="sauna" name="sauna" required>
+        <option value="">-- Please choose --</option>
+        <option value="smoke">Smoke Sauna</option>
+        <option value="wood">Wood-fired Lakeside Sauna</option>
+        <option value="cabin">Small Cabin Sauna</option>
+      </select><br>
 
-/* Style the form inputs so they are easy to click */
-input, select, button {
-  padding: 8px;
-  margin-top: 5px;
-  margin-bottom: 15px;
-  font-size: 16px;
-}
+      <label for="evening">Which evening? (e.g., Monday Week 1):</label><br>
+      <input type="text" id="evening" name="evening" required><br>
 
-/* Style the submit button */
-button {
-  background-color: #f2b544;
-  color: #1e2b42;
-  font-weight: bold;
-  border: none;
-  cursor: pointer;
-}
+      <p>The total price will depend on the evenings you choose.</p>
 
-footer {
-  margin-top: 40px;
-  border-top: 1px solid #f2b544;
-  padding-top: 10px;
-  font-size: 14px;
-}
+      <button type="submit">Send Request</button>
+      
+    </form>
+  </main>
+
+  <footer>
+    <p>Kuivasjärven Rantasaunat. Owner: Ville Ylinen.</p>
+  </footer>
+
+</body>
+</html>
